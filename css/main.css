@@ -183,7 +183,7 @@ select {
 /* Back title */
 .hero-title-back {
   position: absolute;
-  top: 80px;
+  top: 55px;
   left: 50%;
   transform: translateX(-50%);
   margin: 0;
